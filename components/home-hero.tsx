@@ -1,20 +1,21 @@
 import {
   ArrowUpRight,
-  Phone,
+  MessageSquareText,
   MapPin,
   CarFront,
   Banknote,
   Clock3,
   Sun,
 } from "lucide-react";
+import { sms } from "@/lib/site";
 export function HomeHero() {
   return (
     <>
       <section className="hero">
         <img
           className="hero-img"
-          src="/waikiki.webp"
-          alt="Sunset over the Waikīkī beachfront and Diamond Head"
+          src="/hero-sienna.webp"
+          alt="White Toyota Sienna minivan driving along Waikīkī with Diamond Head behind"
           fetchPriority="high"
         />
         <div className="shell hero-inner">
@@ -34,8 +35,8 @@ export function HomeHero() {
             <a className="btn" href="/request-service">
               Request Service <ArrowUpRight size={19} />
             </a>
-            <a className="btn glass" href="tel:+18087636200">
-              <Phone size={16} /> Call Now
+            <a className="btn glass" href={sms}>
+              <MessageSquareText size={16} /> Text Us
             </a>
           </div>
         </div>

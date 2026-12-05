@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/header";
-import { origin, phone, tel } from "@/lib/site";
+import { origin, phone, sms } from "@/lib/site";
 import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
-  icons: { icon: "/monogram.webp" },
+  icons: { icon: "/icon-sienna.png" },
 };
 export const viewport: Viewport = {
-  themeColor: "#fbf9f3",
+  themeColor: "#ffffff",
   colorScheme: "light",
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
@@ -22,9 +22,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <footer>
           <div className="shell footer-in">
             <img
-              src="/mono.webp"
+              src="/logo-sienna.webp"
               width="140"
-              height="70"
+              height="108"
               alt="Sunshine Shuttle Hawaii"
             />
             <div>
@@ -39,7 +39,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <a href="/contact">Contact</a>
               <a href="/request-service">Request Service</a>
             </nav>
-            <a href={tel}>{phone}</a>
+            <a href={sms}>Text {phone}</a>
           </div>
         </footer>
         <script

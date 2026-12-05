@@ -1,14 +1,15 @@
-import { ArrowUpRight, Phone, CalendarDays } from "lucide-react";
+import { ArrowUpRight, MessageSquareText } from "lucide-react";
 import data from "@/lib/business.json";
-import { phone, tel } from "@/lib/site";
+import { phone, sms } from "@/lib/site";
+import { BookingForm } from "@/components/booking-form";
 function Actions() {
   return (
     <div className="buttons">
       <a className="btn" href="/request-service">
         Request Service <ArrowUpRight size={17} />
       </a>
-      <a className="btn outline" href={tel}>
-        <Phone size={17} /> Call Now
+      <a className="btn outline" href={sms}>
+        <MessageSquareText size={17} /> Text Us
       </a>
     </div>
   );
@@ -21,7 +22,7 @@ export function ReservationCTA() {
       </div>
       <h2>Travel with Sunshine</h2>
       <p>
-        Call <a href={tel}>{phone}</a> between 8 AM and 9 PM, any day of the
+        Text <a href={sms}>{phone}</a> between 8 AM and 9 PM, any day of the
         week.
       </p>
       <Actions />
@@ -49,8 +50,8 @@ export function About() {
       </p>
       <img
         className="editorial"
-        src="/coast.webp"
-        alt="Coastal highway along Oahu’s eastern shore"
+        src="/coast-sienna.webp"
+        alt="Toyota Sienna minivan on the coastal highway along Oahu’s windward shore"
       />
       <h2>Reliable transportation for Oahu’s kamaʻāina and visitors</h2>
       <p>
@@ -111,7 +112,7 @@ export function FAQ() {
               <p key={i}>
                 {p.split(phone).map((s, j) => (
                   <span key={j}>
-                    {j > 0 && <a href={tel}>{phone}</a>}
+                    {j > 0 && <a href={sms}>{phone}</a>}
                     {s}
                   </span>
                 ))}
@@ -130,16 +131,17 @@ export function Contact() {
         <i /> RESERVATIONS & INQUIRIES
       </div>
       <h2>Sunshine Shuttle</h2>
-      <a className="big-phone" href={tel}>
+      <a className="big-phone" href={sms}>
         {phone}
       </a>
+      <p>Text messages are preferred for reservations and questions.</p>
       <h3>Reservation hours</h3>
       <p>Monday through Sunday · 8 AM to 9 PM (Hawaii time)</p>
       <p>
         Rides are available for scheduling 24 hours a day, 7 days a week. Please
         arrange your ride at least two days before pickup. Have your pickup
         date, time, location, destination, and number of passengers ready when
-        you call.
+        you text.
       </p>
       <Actions />
     </>
@@ -150,26 +152,16 @@ export function Request() {
     <>
       <p>
         Request your transportation with Sunshine Shuttle Hawaii. For assistance
-        or to arrange your ride directly, call:
+        or to arrange your ride directly, text:
       </p>
-      <a className="big-phone" href={tel}>
+      <a className="big-phone" href={sms}>
         {phone}
       </a>
       <p>
         Reservation hours: 8 AM to 9 PM daily. Please request your ride at least
         two days in advance.
       </p>
-      <section className="embed">
-        <CalendarDays size={28} />
-        <h2>Online reservation form</h2>
-        <p>
-          The online form is not available here yet. Please call to request your
-          shuttle; no reservation has been submitted.
-        </p>
-        <a className="btn" href={tel}>
-          <Phone size={16} /> Call Now
-        </a>
-      </section>
+      <BookingForm />
     </>
   );
 }

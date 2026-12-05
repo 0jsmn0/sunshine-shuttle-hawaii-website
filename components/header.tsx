@@ -1,7 +1,8 @@
 "use client";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu, Phone, X } from "lucide-react";
+import { ArrowUpRight, Menu, MessageSquareText, X } from "lucide-react";
+import { phone, sms } from "@/lib/site";
 export const links = [
   ["Home", "/"],
   ["About Us", "/about"],
@@ -18,9 +19,9 @@ export function Header() {
         <a href="/" aria-label="Sunshine Shuttle Hawaii home">
           <img
             className="brand"
-            src="/logo.webp"
-            width="158"
-            height="79"
+            src="/logo-sienna.webp"
+            width="640"
+            height="494"
             alt="Sunshine Shuttle Hawaii"
           />
         </a>
@@ -43,9 +44,9 @@ export function Header() {
           </a>
         </nav>
         <div className="header-actions">
-          <a className="tel" href="tel:+18087636200">
-            <Phone size={17} />
-            808-763-6200
+          <a className="tel" href={sms} aria-label={`Text ${phone}`}>
+            <MessageSquareText size={17} />
+            {phone}
           </a>
           <a className="btn header-request" href="/request-service">
             Request Service <ArrowUpRight size={17} />

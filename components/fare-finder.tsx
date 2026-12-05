@@ -32,7 +32,7 @@ export function FareFinder() {
       <p role="status">
         {rows.length
           ? `${rows.length} ${rows.length === 1 ? 'fare' : 'fares'} found`
-          : "No matching fares. Try a nearby town or call 808-763-6200 for assistance."}
+          : "No matching fares. Try a nearby town or text 808-763-6200 for assistance."}
       </p>
       <nav className="region-links" aria-label="Fare regions">
         {data.regions

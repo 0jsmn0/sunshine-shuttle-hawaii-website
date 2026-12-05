@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import data from "@/lib/business.json";
-import { seo } from "@/lib/site";
+import { phone, seo, sms } from "@/lib/site";
 import { FareFinder } from "@/components/fare-finder";
 import {
   About,
@@ -70,7 +70,7 @@ export default async function Page({
             </p>
             <p>
               Schedule rides for any hour. Reservations are accepted from 8 AM
-              to 9 PM. Call <a href="tel:+18087636200">808-763-6200</a> to
+              to 9 PM. Text <a href={sms}>{phone}</a> to
               arrange your shuttle.
             </p>
             <FareFinder />

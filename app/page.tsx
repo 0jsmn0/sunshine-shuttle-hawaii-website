@@ -1,6 +1,6 @@
 import { HomeHero } from "@/components/home-hero";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { seo } from "@/lib/site";
+import { phone, seo, sms } from "@/lib/site";
 import data from "@/lib/business.json";
 export const metadata = seo("/");
 export default function Home() {
@@ -28,10 +28,10 @@ export default function Home() {
         </div>
         <figure>
           <img
-            src="/coast.webp"
-            alt="Winding coastal road above the turquoise waters of eastern Oahu"
-            width="1250"
-            height="682"
+            src="/airport-sienna.webp"
+            alt="Driver loading a family’s luggage into a Toyota Sienna at Honolulu airport"
+            width="1200"
+            height="670"
           />
         </figure>
       </section>
@@ -65,7 +65,7 @@ export default function Home() {
           seven days a week. Reservations are accepted from 8 AM to 9 PM.
         </p>
         <p>
-          Call <a href="tel:+18087636200">808-763-6200</a> to arrange your
+          Text <a href={sms}>{phone}</a> to arrange your
           transportation.
         </p>
         <a className="text-link" href="/about">
