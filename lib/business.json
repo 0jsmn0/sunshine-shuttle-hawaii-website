@@ -449,48 +449,54 @@
       "label": "Waialua"
     }
   ],
-  "faq": [
-    [
-      "What areas on Oahu do you service?",
-      "Sunshine Shuttle provides island-wide transportation throughout Oahu, including Kapolei, Mililani, Kāneʻohe, and other locations across the island."
-    ],
-    [
-      "How can I make a reservation?",
-      "Rides are available for scheduling 24 hours a day, 7 days a week.\n\nReservation hours are 8 AM to 9 PM.\n\nCall 808-763-6200 to arrange your transportation."
-    ],
-    [
-      "Is there an additional charge for more than one person?",
-      "Quoted flat rates include 1 to 4 passengers.\n\nFor parties with more than 4 passengers, there is an additional charge of $5 per person.\n\nThe maximum number of passengers per vehicle is 6."
-    ],
-    [
-      "What information is needed for airport arrivals?",
-      "For pickups at Honolulu International Airport, customers should provide:\n\n- Pickup date\n- Pickup time\n- Airline and flight number\n- Destination\n- Number of passengers\n- Party name and phone number"
-    ],
-    [
-      "What if my flight arrival is delayed or changed?",
-      "Sunshine Shuttle checks with the airport to confirm actual flight arrival times.\n\nPlease notify the company as soon as possible if your flight time changes."
-    ],
-    [
-      "What if my departure flight is delayed and I need to change my pickup time?",
-      "Please notify Sunshine Shuttle as soon as you become aware of the change. The company will do its best to accommodate the revised pickup time."
-    ],
-    [
-      "How far in advance should I make a reservation?",
-      "Customers are asked to schedule their reservation at least 2 days before the pickup time."
-    ],
-    [
-      "When should I contact Sunshine Shuttle after landing?",
-      "Call 808-763-6200 when you arrive at baggage claim.\n\nThe company will provide instructions for the designated airport pickup area and information about the driver's vehicle.\n\nIf you have no luggage to collect, call after disembarking the plane."
-    ],
-    [
-      "Do you accept credit cards?",
-      "Sunshine Shuttle accepts Visa, Mastercard, and American Express.\n\nPlease mention credit card payment when making your reservation and notify the driver before leaving your home or hotel.\n\nA $2 fee applies to credit card transactions."
-    ],
-    [
-      "Are there additional charges for oversized items?",
-      "Surfboards, bicycles, and oversized boxes incur a $5 charge per item."
-    ]
+  
+"faq": [
+  [
+    "What areas on Oahu do you service?",
+    "Sunshine Shuttle provides island-wide transportation throughout Oahu, including Honolulu, Waikīkī, Kapolei, Mililani, Kāneʻohe, the North Shore, and other locations across the island."
   ],
+  [
+    "What kind of vehicles do you use?",
+    "Our shuttles are Toyota Sienna minivans: clean, comfortable, air-conditioned, and roomy enough for up to 6 passengers and their luggage."
+  ],
+  [
+    "How can I make a reservation?",
+    "Rides are available for scheduling 24 hours a day, 7 days a week.\n\nReservation hours are 8 AM to 9 PM.\n\nText 808-763-6200 or use the Request Service form to arrange your transportation. Text messages are preferred."
+  ],
+  [
+    "How soon will I hear back after I request a ride?",
+    "Please allow up to 3 hours for a response, but we will try to get back to you within 30 minutes. Your ride is confirmed once we text you back."
+  ],
+  [
+    "Is there an additional charge for more than one person?",
+    "Quoted flat rates include 1 to 4 passengers.\n\nFor parties with more than 4 passengers, there is an additional charge of $5 per person.\n\nThe maximum number of passengers per vehicle is 6."
+  ],
+  [
+    "Do you provide car seats?",
+    "Yes. Child car seats are available for an additional fee. Please request them when you book so we can have them ready."
+  ],
+  [
+    "What information is needed for airport arrivals?",
+    "For pickups at Honolulu International Airport, please provide:\n\n- Pickup date\n- Airline and flight number, or your arrival time\n- Destination address\n- Number of passengers\n- Party name and phone number"
+  ],
+  [
+    "What if my flight arrival is delayed or changed?",
+    "Sunshine Shuttle checks with the airport to confirm actual flight arrival times.\n\nPlease text us as soon as possible if your flight time changes."
+  ],
+  [
+    "What if my departure flight is delayed and I need to change my pickup time?",
+    "Please text Sunshine Shuttle as soon as you become aware of the change. We will do our best to accommodate the revised pickup time."
+  ],
+  [
+    "When should I contact Sunshine Shuttle after landing?",
+    "Text 808-763-6200 when you arrive at baggage claim.\n\nWe will reply with instructions for the designated airport pickup area and information about your driver and vehicle.\n\nIf you have no luggage to collect, text after leaving the plane."
+  ],
+  [
+    "What payment methods do you accept?",
+    "Sunshine Shuttle accepts cash, Visa, Mastercard, and American Express. Please mention credit card payment when you book."
+  ]
+],
+
   "meta": [
     {
       "path": "/",
