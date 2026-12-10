@@ -1,548 +1,639 @@
 {
   "fares": [
-  {
-    "name": "Ala Moana",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Ala Moana"
-  },
-  {
-    "name": "ʻĀina Haina",
-    "fare": 49,
-    "region": "East Honolulu",
-    "aliases": ["Aina Haina", "'Āina Haina", "'Aina Haina"],
-    "label": "ʻĀina Haina"
-  },
-  {
-    "name": "Diamond Head",
-    "fare": 44,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Diamond Head"
-  },
-  {
-    "name": "Hawaiʻi Kai",
-    "fare": 59,
-    "region": "East Honolulu",
-    "aliases": ["Hawaii Kai", "Hawai'i Kai", "Hanauma Bay"],
-    "label": "Hawaiʻi Kai"
-  },
-  {
-    "name": "Kahala",
-    "fare": 44,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Kahala"
-  },
-  {
-    "name": "Kaimukī",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": ["Kaimuki"],
-    "label": "Kaimukī"
-  },
-  {
-    "name": "Kakaʻako",
-    "fare": 34,
-    "region": "East Honolulu",
-    "aliases": ["Kakaako", "Kaka'ako"],
-    "label": "Kakaʻako"
-  },
-  {
-    "name": "Kalama Valley",
-    "fare": 64,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Kalama Valley"
-  },
-  {
-    "name": "Kapahulu",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Kapahulu"
-  },
-  {
-    "name": "Kapiʻolani",
-    "fare": 34,
-    "region": "East Honolulu",
-    "aliases": ["Kapiolani", "Kapi'olani"],
-    "label": "Kapiʻolani"
-  },
-  {
-    "name": "Kuliʻouʻou",
-    "fare": 54,
-    "region": "East Honolulu",
-    "aliases": ["Kuliouou", "Kuli'ou'ou", "Kuli'ouou"],
-    "label": "Kuliʻouʻou"
-  },
-  {
-    "name": "Makiki",
-    "fare": 34,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Makiki"
-  },
-  {
-    "name": "Mānoa",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": ["Manoa"],
-    "label": "Mānoa"
-  },
-  {
-    "name": "McCully",
-    "fare": 34,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "McCully"
-  },
-  {
-    "name": "Mōʻiliʻili",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": ["Moiliili", "Mo'ili'ili", "Moili'ili"],
-    "label": "Mōʻiliʻili"
-  },
-  {
-    "name": "Niu Valley",
-    "fare": 54,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Niu Valley"
-  },
-  {
-    "name": "St. Louis Heights",
-    "fare": 44,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "St. Louis Heights"
-  },
-  {
-    "name": "Sierra Drive",
-    "fare": 44,
-    "region": "East Honolulu",
-    "aliases": [],
-    "label": "Sierra Drive"
-  },
-  {
-    "name": "University",
-    "fare": 34,
-    "region": "East Honolulu",
-    "aliases": [
-      "UH",
-      "UH Manoa",
-      "UH Mānoa",
-      "University of Hawaii",
-      "University of Hawaiʻi",
-      "University of Hawaii Manoa",
-      "University of Hawaiʻi Mānoa"
+    {
+      "name": "Ala Moana",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Ala Moana"
+    },
+    {
+      "name": "ʻĀina Haina",
+      "fare": 49,
+      "region": "East Honolulu",
+      "aliases": [
+        "Aina Haina",
+        "'Āina Haina",
+        "'Aina Haina"
+      ],
+      "label": "ʻĀina Haina"
+    },
+    {
+      "name": "Diamond Head",
+      "fare": 44,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Diamond Head"
+    },
+    {
+      "name": "Hawaiʻi Kai",
+      "fare": 59,
+      "region": "East Honolulu",
+      "aliases": [
+        "Hawaii Kai",
+        "Hawai'i Kai",
+        "Hanauma Bay"
+      ],
+      "label": "Hawaiʻi Kai"
+    },
+    {
+      "name": "Kahala",
+      "fare": 44,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Kahala"
+    },
+    {
+      "name": "Kaimukī",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [
+        "Kaimuki"
+      ],
+      "label": "Kaimukī"
+    },
+    {
+      "name": "Kakaʻako",
+      "fare": 34,
+      "region": "East Honolulu",
+      "aliases": [
+        "Kakaako",
+        "Kaka'ako"
+      ],
+      "label": "Kakaʻako"
+    },
+    {
+      "name": "Kalama Valley",
+      "fare": 64,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Kalama Valley"
+    },
+    {
+      "name": "Kapahulu",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Kapahulu"
+    },
+    {
+      "name": "Kapiʻolani",
+      "fare": 34,
+      "region": "East Honolulu",
+      "aliases": [
+        "Kapiolani",
+        "Kapi'olani"
+      ],
+      "label": "Kapiʻolani"
+    },
+    {
+      "name": "Kuliʻouʻou",
+      "fare": 54,
+      "region": "East Honolulu",
+      "aliases": [
+        "Kuliouou",
+        "Kuli'ou'ou",
+        "Kuli'ouou"
+      ],
+      "label": "Kuliʻouʻou"
+    },
+    {
+      "name": "Makiki",
+      "fare": 34,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Makiki"
+    },
+    {
+      "name": "Mānoa",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [
+        "Manoa"
+      ],
+      "label": "Mānoa"
+    },
+    {
+      "name": "McCully",
+      "fare": 34,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "McCully"
+    },
+    {
+      "name": "Mōʻiliʻili",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [
+        "Moiliili",
+        "Mo'ili'ili",
+        "Moili'ili"
+      ],
+      "label": "Mōʻiliʻili"
+    },
+    {
+      "name": "Niu Valley",
+      "fare": 54,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Niu Valley"
+    },
+    {
+      "name": "St. Louis Heights",
+      "fare": 44,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "St. Louis Heights"
+    },
+    {
+      "name": "Sierra Drive",
+      "fare": 44,
+      "region": "East Honolulu",
+      "aliases": [],
+      "label": "Sierra Drive"
+    },
+    {
+      "name": "University",
+      "fare": 34,
+      "region": "East Honolulu",
+      "aliases": [
+        "UH",
+        "UH Manoa",
+        "UH Mānoa",
+        "University of Hawaii",
+        "University of Hawaiʻi",
+        "University of Hawaii Manoa",
+        "University of Hawaiʻi Mānoa"
+      ],
+      "label": "University"
+    },
+    {
+      "name": "Waiʻalae Iki",
+      "fare": 44,
+      "region": "East Honolulu",
+      "aliases": [
+        "Waialae Iki",
+        "Wai'alae Iki"
+      ],
+      "label": "Waiʻalae Iki"
+    },
+    {
+      "name": "Waikīkī",
+      "fare": 39,
+      "region": "East Honolulu",
+      "aliases": [
+        "Waikiki"
+      ],
+      "label": "Waikīkī"
+    },
+    {
+      "name": "ʻAhuimanu",
+      "fare": 54,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Ahuimanu",
+        "'Ahuimanu"
+      ],
+      "label": "ʻAhuimanu"
+    },
+    {
+      "name": "Hauʻula",
+      "fare": 94,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Hauula",
+        "Hau'ula"
+      ],
+      "label": "Hauʻula"
+    },
+    {
+      "name": "Kāʻaʻawa",
+      "fare": 84,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Kaaawa",
+        "Ka'a'awa",
+        "Ka'aawa"
+      ],
+      "label": "Kāʻaʻawa"
+    },
+    {
+      "name": "Kahana",
+      "fare": 89,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Kahana"
+    },
+    {
+      "name": "Kailua",
+      "fare": 59,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Kailua"
+    },
+    {
+      "name": "Kāneʻohe",
+      "fare": 54,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Kaneohe",
+        "Kane'ohe"
+      ],
+      "label": "Kāneʻohe"
+    },
+    {
+      "name": "Kāneʻohe Bay Drive",
+      "fare": 54,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Kaneohe Bay Drive",
+        "Kane'ohe Bay Drive",
+        "Kaneohe Bay Dr",
+        "K Bay Drive",
+        "K-Bay Drive"
+      ],
+      "label": "Kāneʻohe Bay Drive"
+    },
+    {
+      "name": "Kāneʻohe Marine Corps Base Hawaiʻi (KMCBH)",
+      "fare": 54,
+      "region": "Windward Oahu",
+      "aliases": [
+        "KMCBH",
+        "MCBH",
+        "Kaneohe Marine Corps Base",
+        "Kāneʻohe Marine Corps Base",
+        "Kaneohe Marine Corps Base Hawaii",
+        "Kaneohe Marine Base",
+        "Marine Corps Base Hawaii",
+        "Marine Corps Base Hawaiʻi"
+      ],
+      "label": "Kāneʻohe Marine Corps Base Hawaiʻi (KMCBH)"
+    },
+    {
+      "name": "Kualoa Ranch",
+      "fare": 69,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Kualoa"
+      ],
+      "label": "Kualoa Ranch"
+    },
+    {
+      "name": "Kahuku",
+      "fare": 100,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Kahuku"
+    },
+    {
+      "name": "Laʻie",
+      "fare": 99,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Laie",
+        "La'ie"
+      ],
+      "label": "Laʻie"
+    },
+    {
+      "name": "Lanikai",
+      "fare": 64,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Lanikai"
+    },
+    {
+      "name": "Maunawili",
+      "fare": 59,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Maunawili"
+    },
+    {
+      "name": "Pūnaluʻu",
+      "fare": 89,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Punaluu"
+      ],
+      "label": "Pūnaluʻu"
+    },
+    {
+      "name": "Temple Valley",
+      "fare": 54,
+      "region": "Windward Oahu",
+      "aliases": [],
+      "label": "Temple Valley"
+    },
+    {
+      "name": "Waimānalo",
+      "fare": 64,
+      "region": "Windward Oahu",
+      "aliases": [
+        "Waimanalo",
+        "Makapuʻu",
+        "Makapuu",
+        "Makapu'u"
+      ],
+      "label": "Waimānalo"
+    },
+    {
+      "name": "ʻAiea",
+      "fare": 39,
+      "region": "Central Oahu",
+      "aliases": [
+        "Aiea",
+        "'Aiea"
+      ],
+      "label": "ʻAiea"
+    },
+    {
+      "name": "Mililani",
+      "fare": 54,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Mililani"
+    },
+    {
+      "name": "Mililani Town",
+      "fare": 54,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Mililani Town"
+    },
+    {
+      "name": "Mililani Mauka",
+      "fare": 54,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Mililani Mauka"
+    },
+    {
+      "name": "Mililani Tech Park",
+      "fare": 54,
+      "region": "Central Oahu",
+      "aliases": [
+        "Tech Park"
+      ],
+      "label": "Mililani Tech Park"
+    },
+    {
+      "name": "Newtown",
+      "fare": 39,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Newtown"
+    },
+    {
+      "name": "Pacific Palisades",
+      "fare": 39,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Pacific Palisades"
+    },
+    {
+      "name": "Pearl City",
+      "fare": 39,
+      "region": "Central Oahu",
+      "aliases": [
+        "Pearlridge"
+      ],
+      "label": "Pearl City"
+    },
+    {
+      "name": "Schofield",
+      "fare": 64,
+      "region": "Central Oahu",
+      "aliases": [
+        "Schofield Barracks"
+      ],
+      "label": "Schofield"
+    },
+    {
+      "name": "Wahiawā",
+      "fare": 59,
+      "region": "Central Oahu",
+      "aliases": [
+        "Wahiawa",
+        "Wahiwa"
+      ],
+      "label": "Wahiawā"
+    },
+    {
+      "name": "Waikele",
+      "fare": 44,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Waikele"
+    },
+    {
+      "name": "Waipahu",
+      "fare": 49,
+      "region": "Central Oahu",
+      "aliases": [],
+      "label": "Waipahu"
+    },
+    {
+      "name": "Waipiʻo",
+      "fare": 49,
+      "region": "Central Oahu",
+      "aliases": [
+        "Waipio",
+        "Waipi'o"
+      ],
+      "label": "Waipiʻo"
+    },
+    {
+      "name": "ʻEwa Beach",
+      "fare": 59,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Ewa Beach",
+        "Ewa",
+        "'Ewa Beach"
+      ],
+      "label": "ʻEwa Beach"
+    },
+    {
+      "name": "Kapolei",
+      "fare": 59,
+      "region": "Leeward Oahu",
+      "aliases": [],
+      "label": "Kapolei"
+    },
+    {
+      "name": "Ko Olina",
+      "fare": 64,
+      "region": "Leeward Oahu",
+      "aliases": [],
+      "label": "Ko Olina"
+    },
+    {
+      "name": "Mākaha",
+      "fare": 106,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Makaha"
+      ],
+      "label": "Mākaha"
+    },
+    {
+      "name": "Māʻili",
+      "fare": 89,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Maili",
+        "Ma'ili"
+      ],
+      "label": "Māʻili"
+    },
+    {
+      "name": "Nānākuli",
+      "fare": 79,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Nanakuli"
+      ],
+      "label": "Nānākuli"
+    },
+    {
+      "name": "Royal Kunia",
+      "fare": 54,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Kunia"
+      ],
+      "label": "Royal Kunia"
+    },
+    {
+      "name": "Village Park",
+      "fare": 54,
+      "region": "Leeward Oahu",
+      "aliases": [],
+      "label": "Village Park"
+    },
+    {
+      "name": "Waiʻanae",
+      "fare": 106,
+      "region": "Leeward Oahu",
+      "aliases": [
+        "Waianae",
+        "Wai'anae"
+      ],
+      "label": "Waiʻanae"
+    },
+    {
+      "name": "Haleʻiwa",
+      "fare": 89,
+      "region": "North Shore",
+      "aliases": [
+        "Haleiwa",
+        "Hale'iwa"
+      ],
+      "label": "Haleʻiwa"
+    },
+    {
+      "name": "Kahuku",
+      "fare": 106,
+      "region": "North Shore",
+      "aliases": [],
+      "label": "Kahuku"
+    },
+    {
+      "name": "Mokulēʻia",
+      "fare": 89,
+      "region": "North Shore",
+      "aliases": [
+        "Mokuleia",
+        "Mokule'ia"
+      ],
+      "label": "Mokulēʻia"
+    },
+    {
+      "name": "Pūpūkea",
+      "fare": 96,
+      "region": "North Shore",
+      "aliases": [
+        "Pupukea"
+      ],
+      "label": "Pūpūkea"
+    },
+    {
+      "name": "Sunset Beach",
+      "fare": 96,
+      "region": "North Shore",
+      "aliases": [],
+      "label": "Sunset Beach"
+    },
+    {
+      "name": "Turtle Bay",
+      "fare": 106,
+      "region": "North Shore",
+      "aliases": [],
+      "label": "Turtle Bay"
+    },
+    {
+      "name": "Waimea",
+      "fare": 89,
+      "region": "North Shore",
+      "aliases": [],
+      "label": "Waimea"
+    },
+    {
+      "name": "Waialua",
+      "fare": 89,
+      "region": "North Shore",
+      "aliases": [],
+      "label": "Waialua"
+    }
+  ],
+  "faq": [
+    [
+      "What areas on Oahu do you service?",
+      "Sunshine Shuttle provides island-wide transportation throughout Oahu, including Honolulu, Waikīkī, Kapolei, Mililani, Kāneʻohe, the North Shore, and other locations across the island."
     ],
-    "label": "University"
-  },
-  {
-    "name": "Waiʻalae Iki",
-    "fare": 44,
-    "region": "East Honolulu",
-    "aliases": ["Waialae Iki", "Wai'alae Iki"],
-    "label": "Waiʻalae Iki"
-  },
-  {
-    "name": "Waikīkī",
-    "fare": 39,
-    "region": "East Honolulu",
-    "aliases": ["Waikiki"],
-    "label": "Waikīkī"
-  },
-  {
-    "name": "ʻAhuimanu",
-    "fare": 54,
-    "region": "Windward Oahu",
-    "aliases": ["Ahuimanu", "'Ahuimanu"],
-    "label": "ʻAhuimanu"
-  },
-  {
-    "name": "Hauʻula",
-    "fare": 94,
-    "region": "Windward Oahu",
-    "aliases": ["Hauula", "Hau'ula"],
-    "label": "Hauʻula"
-  },
-  {
-    "name": "Kāʻaʻawa",
-    "fare": 84,
-    "region": "Windward Oahu",
-    "aliases": ["Kaaawa", "Ka'a'awa", "Ka'aawa"],
-    "label": "Kāʻaʻawa"
-  },
-  {
-    "name": "Kahana",
-    "fare": 89,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Kahana"
-  },
-  {
-    "name": "Kailua",
-    "fare": 59,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Kailua"
-  },
-  {
-    "name": "Kāneʻohe",
-{
-  "name": "Kāneʻohe",
-  "fare": 54,
-  "region": "Windward Oahu",
-  "aliases": ["Kaneohe", "Kane'ohe"],
-  "label": "Kāneʻohe"
-},
-{
-  "name": "Kāneʻohe Bay Drive",
-  "fare": 54,
-  "region": "Windward Oahu",
-  "aliases": [
-    "Kaneohe Bay Drive",
-    "Kane'ohe Bay Drive",
-    "Kaneohe Bay Dr",
-    "K Bay Drive",
-    "K-Bay Drive"
+    [
+      "What kind of vehicles do you use?",
+      "Our shuttles are Toyota Sienna minivans: clean, comfortable, air-conditioned, and roomy enough for up to 6 passengers and their luggage."
+    ],
+    [
+      "How can I make a reservation?",
+      "Rides are available for scheduling 24 hours a day, 7 days a week.\n\nReservation hours are 8 AM to 9 PM.\n\nText 808-763-6200 or use the Request Service form to arrange your transportation. Text messages are preferred."
+    ],
+    [
+      "How soon will I hear back after I request a ride?",
+      "Please allow up to 3 hours for a response, but we will try to get back to you within 30 minutes. Your ride is confirmed once we text you back."
+    ],
+    [
+      "Is there an additional charge for more than one person?",
+      "Quoted flat rates include 1 to 4 passengers.\n\nFor parties with more than 4 passengers, there is an additional charge of $5 per person.\n\nThe maximum number of passengers per vehicle is 6."
+    ],
+    [
+      "Do you provide car seats?",
+      "Yes. Child car seats are available for an additional fee. Please request them when you book so we can have them ready."
+    ],
+    [
+      "What information is needed for airport arrivals?",
+      "For pickups at Honolulu International Airport, please provide:\n\n- Pickup date\n- Airline and flight number, or your arrival time\n- Destination address\n- Number of passengers\n- Party name and phone number"
+    ],
+    [
+      "What if my flight arrival is delayed or changed?",
+      "Sunshine Shuttle checks with the airport to confirm actual flight arrival times.\n\nPlease text us as soon as possible if your flight time changes."
+    ],
+    [
+      "What if my departure flight is delayed and I need to change my pickup time?",
+      "Please text Sunshine Shuttle as soon as you become aware of the change. We will do our best to accommodate the revised pickup time."
+    ],
+    [
+      "When should I contact Sunshine Shuttle after landing?",
+      "Text 808-763-6200 when you arrive at baggage claim.\n\nWe will reply with instructions for the designated airport pickup area and information about your driver and vehicle.\n\nIf you have no luggage to collect, text after leaving the plane."
+    ],
+    [
+      "What payment methods do you accept?",
+      "Sunshine Shuttle accepts cash, Visa, Mastercard, and American Express. Please mention credit card payment when you book."
+    ]
   ],
-  "label": "Kāneʻohe Bay Drive"
-},
-{
-  "name": "Kāneʻohe Marine Corps Base Hawaiʻi (KMCBH)",
-  "fare": 54,
-  "region": "Windward Oahu",
-  "aliases": [
-    "KMCBH",
-    "MCBH",
-    "Kaneohe Marine Corps Base",
-    "Kāneʻohe Marine Corps Base",
-    "Kaneohe Marine Corps Base Hawaii",
-    "Kaneohe Marine Base",
-    "Marine Corps Base Hawaii",
-    "Marine Corps Base Hawaiʻi"
-  ],
-  "label": "Kāneʻohe Marine Corps Base Hawaiʻi (KMCBH)"
-},
-{
-  "name": "Kualoa Ranch",
-  "fare": 69,
-  "region": "Windward Oahu",
-  "aliases": ["Kualoa"],
-  "label": "Kualoa Ranch"
-}
-  {
-    "name": "Kahuku",
-    "fare": 100,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Kahuku"
-  },
-  {
-    "name": "Laʻie",
-    "fare": 99,
-    "region": "Windward Oahu",
-    "aliases": ["Laie", "La'ie"],
-    "label": "Laʻie"
-  },
-  {
-    "name": "Lanikai",
-    "fare": 64,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Lanikai"
-  },
-  {
-    "name": "Maunawili",
-    "fare": 59,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Maunawili"
-  },
-  {
-    "name": "Pūnaluʻu",
-    "fare": 89,
-    "region": "Windward Oahu",
-    "aliases": ["Punaluu"],
-    "label": "Pūnaluʻu"
-  },
-  {
-    "name": "Temple Valley",
-    "fare": 54,
-    "region": "Windward Oahu",
-    "aliases": [],
-    "label": "Temple Valley"
-  },
-  {
-    "name": "Waimānalo",
-    "fare": 64,
-    "region": "Windward Oahu",
-    "aliases": ["Waimanalo", "Makapuʻu", "Makapuu", "Makapu'u"],
-    "label": "Waimānalo"
-  },
-  {
-    "name": "ʻAiea",
-    "fare": 39,
-    "region": "Central Oahu",
-    "aliases": ["Aiea", "'Aiea"],
-    "label": "ʻAiea"
-  },
-  {
-    "name": "Mililani",
-    "fare": 54,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Mililani"
-  },
-  {
-    "name": "Mililani Town",
-    "fare": 54,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Mililani Town"
-  },
-  {
-    "name": "Mililani Mauka",
-    "fare": 54,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Mililani Mauka"
-  },
-  {
-    "name": "Mililani Tech Park",
-    "fare": 54,
-    "region": "Central Oahu",
-    "aliases": ["Tech Park"],
-    "label": "Mililani Tech Park"
-  },
-  {
-    "name": "Newtown",
-    "fare": 39,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Newtown"
-  },
-  {
-    "name": "Pacific Palisades",
-    "fare": 39,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Pacific Palisades"
-  },
-  {
-    "name": "Pearl City",
-    "fare": 39,
-    "region": "Central Oahu",
-    "aliases": ["Pearlridge"],
-    "label": "Pearl City"
-  },
-  {
-    "name": "Schofield",
-    "fare": 64,
-    "region": "Central Oahu",
-    "aliases": ["Schofield Barracks"],
-    "label": "Schofield"
-  },
-  {
-    "name": "Wahiawā",
-    "fare": 59,
-    "region": "Central Oahu",
-    "aliases": ["Wahiawa", "Wahiwa"],
-    "label": "Wahiawā"
-  },
-  {
-    "name": "Waikele",
-    "fare": 44,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Waikele"
-  },
-  {
-    "name": "Waipahu",
-    "fare": 49,
-    "region": "Central Oahu",
-    "aliases": [],
-    "label": "Waipahu"
-  },
-  {
-    "name": "Waipiʻo",
-    "fare": 49,
-    "region": "Central Oahu",
-    "aliases": ["Waipio", "Waipi'o"],
-    "label": "Waipiʻo"
-  },
-  {
-    "name": "ʻEwa Beach",
-    "fare": 59,
-    "region": "Leeward Oahu",
-    "aliases": ["Ewa Beach", "Ewa", "'Ewa Beach"],
-    "label": "ʻEwa Beach"
-  },
-  {
-    "name": "Kapolei",
-    "fare": 59,
-    "region": "Leeward Oahu",
-    "aliases": [],
-    "label": "Kapolei"
-  },
-  {
-    "name": "Ko Olina",
-    "fare": 64,
-    "region": "Leeward Oahu",
-    "aliases": [],
-    "label": "Ko Olina"
-  },
-  {
-    "name": "Mākaha",
-    "fare": 106,
-    "region": "Leeward Oahu",
-    "aliases": ["Makaha"],
-    "label": "Mākaha"
-  },
-  {
-    "name": "Māʻili",
-    "fare": 89,
-    "region": "Leeward Oahu",
-    "aliases": ["Maili", "Ma'ili"],
-    "label": "Māʻili"
-  },
-  {
-    "name": "Nānākuli",
-    "fare": 79,
-    "region": "Leeward Oahu",
-    "aliases": ["Nanakuli"],
-    "label": "Nānākuli"
-  },
-  {
-    "name": "Royal Kunia",
-    "fare": 54,
-    "region": "Leeward Oahu",
-    "aliases": ["Kunia"],
-    "label": "Royal Kunia"
-  },
-  {
-    "name": "Village Park",
-    "fare": 54,
-    "region": "Leeward Oahu",
-    "aliases": [],
-    "label": "Village Park"
-  },
-  {
-    "name": "Waiʻanae",
-    "fare": 106,
-    "region": "Leeward Oahu",
-    "aliases": ["Waianae", "Wai'anae"],
-    "label": "Waiʻanae"
-  },
-  {
-    "name": "Haleʻiwa",
-    "fare": 89,
-    "region": "North Shore",
-    "aliases": ["Haleiwa", "Hale'iwa"],
-    "label": "Haleʻiwa"
-  },
-  {
-    "name": "Kahuku",
-    "fare": 106,
-    "region": "North Shore",
-    "aliases": [],
-    "label": "Kahuku"
-  },
-  {
-    "name": "Mokulēʻia",
-    "fare": 89,
-    "region": "North Shore",
-    "aliases": ["Mokuleia", "Mokule'ia"],
-    "label": "Mokulēʻia"
-  },
-  {
-    "name": "Pūpūkea",
-    "fare": 96,
-    "region": "North Shore",
-    "aliases": ["Pupukea"],
-    "label": "Pūpūkea"
-  },
-  {
-    "name": "Sunset Beach",
-    "fare": 96,
-    "region": "North Shore",
-    "aliases": [],
-    "label": "Sunset Beach"
-  },
-  {
-    "name": "Turtle Bay",
-    "fare": 106,
-    "region": "North Shore",
-    "aliases": [],
-    "label": "Turtle Bay"
-  },
-  {
-    "name": "Waimea",
-    "fare": 89,
-    "region": "North Shore",
-    "aliases": [],
-    "label": "Waimea"
-  },
-  {
-    "name": "Waialua",
-    "fare": 89,
-    "region": "North Shore",
-    "aliases": [],
-    "label": "Waialua"
-  }
-],
-
-"faq": [
-  [
-    "What areas on Oahu do you service?",
-    "Sunshine Shuttle provides island-wide transportation throughout Oahu, including Honolulu, Waikīkī, Kapolei, Mililani, Kāneʻohe, the North Shore, and other locations across the island."
-  ],
-  [
-    "What kind of vehicles do you use?",
-    "Our shuttles are Toyota Sienna minivans: clean, comfortable, air-conditioned, and roomy enough for up to 6 passengers and their luggage."
-  ],
-  [
-    "How can I make a reservation?",
-    "Rides are available for scheduling 24 hours a day, 7 days a week.\n\nReservation hours are 8 AM to 9 PM.\n\nText 808-763-6200 or use the Request Service form to arrange your transportation. Text messages are preferred."
-  ],
-  [
-    "How soon will I hear back after I request a ride?",
-    "Please allow up to 3 hours for a response, but we will try to get back to you within 30 minutes. Your ride is confirmed once we text you back."
-  ],
-  [
-    "Is there an additional charge for more than one person?",
-    "Quoted flat rates include 1 to 4 passengers.\n\nFor parties with more than 4 passengers, there is an additional charge of $5 per person.\n\nThe maximum number of passengers per vehicle is 6."
-  ],
-  [
-    "Do you provide car seats?",
-    "Yes. Child car seats are available for an additional fee. Please request them when you book so we can have them ready."
-  ],
-  [
-    "What information is needed for airport arrivals?",
-    "For pickups at Honolulu International Airport, please provide:\n\n- Pickup date\n- Airline and flight number, or your arrival time\n- Destination address\n- Number of passengers\n- Party name and phone number"
-  ],
-  [
-    "What if my flight arrival is delayed or changed?",
-    "Sunshine Shuttle checks with the airport to confirm actual flight arrival times.\n\nPlease text us as soon as possible if your flight time changes."
-  ],
-  [
-    "What if my departure flight is delayed and I need to change my pickup time?",
-    "Please text Sunshine Shuttle as soon as you become aware of the change. We will do our best to accommodate the revised pickup time."
-  ],
-  [
-    "When should I contact Sunshine Shuttle after landing?",
-    "Text 808-763-6200 when you arrive at baggage claim.\n\nWe will reply with instructions for the designated airport pickup area and information about your driver and vehicle.\n\nIf you have no luggage to collect, text after leaving the plane."
-  ],
-  [
-    "What payment methods do you accept?",
-    "Sunshine Shuttle accepts cash, Visa, Mastercard, and American Express. Please mention credit card payment when you book."
-  ]
-],
-
   "meta": [
     {
       "path": "/",
@@ -582,7 +673,7 @@
     }
   ],
   "regions": [
-    "East Oahu",
+    "East Honolulu",
     "Windward Oahu",
     "Central Oahu",
     "Leeward Oahu",
